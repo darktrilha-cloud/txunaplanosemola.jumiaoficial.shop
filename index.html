@@ -1,0 +1,1189 @@
+<!doctype html>
+<html lang="pt-MZ">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Diário de Calorias de 30 Dias | Plateday Moçambique</title>
+  <meta name="description"
+    content="Converta os quilojoules (kJ) dos rótulos de alimentos em Moçambique para calorias (kcal), registe as suas refeições durante 30 dias e acompanhe a sua semana.">
+  <meta property="og:title" content="Diário de Calorias de 30 Dias | Plateday Moçambique">
+  <meta property="og:description"
+    content="PDF imprimível em A4 para converter rótulos em kJ para kcal, registar refeições e rever a semana.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_MZ">
+  <meta property="og:image" content="/journal.jpg">
+  <meta name="theme-color" content="#183f2b">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='30' cy='36' r='21' fill='%23fb782a'/%3E%3Cpath d='M31 15c2-8 13-11 20-9-3 8-12 12-20 9z' fill='%23265832'/%3E%3C/svg%3E">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: #fcfaf3;
+      color: #183c2a;
+      font: 16px/1.6 Arial, sans-serif;
+    }
+
+    a {
+      color: inherit;
+      text-underline-offset: 4px;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    summary:focus-visible {
+      outline: 2px solid #fb782a;
+      outline-offset: 3px;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    header,
+    nav,
+    .brand,
+    .row,
+    .buy,
+    .hero,
+    footer,
+    .tools {
+      display: flex;
+      align-items: center;
+    }
+
+    header,
+    main,
+    footer {
+      width: min(89%, 1180px);
+      margin: auto;
+    }
+
+    header {
+      height: 88px;
+      justify-content: space-between;
+    }
+
+    nav {
+      gap: 38px;
+      font-size: 15px;
+    }
+
+    header a {
+      text-decoration: none;
+    }
+
+    nav a:hover,
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    .brand {
+      font: bold 33px Georgia, serif;
+      letter-spacing: -1.6px;
+      gap: 10px;
+    }
+
+    .fruit {
+      background: #fb782a;
+      width: 29px;
+      height: 28px;
+      border-radius: 50%;
+      position: relative;
+      transform: rotate(-12deg);
+      margin-top: 6px;
+      flex-shrink: 0;
+    }
+
+    .fruit::after {
+      content: "";
+      position: absolute;
+      background: #265832;
+      width: 16px;
+      height: 9px;
+      border-radius: 100% 0;
+      left: 14px;
+      top: -8px;
+    }
+
+    button,
+    .btn {
+      font: bold 15px Arial, sans-serif;
+      cursor: pointer;
+      border: none;
+      background: #183f2b;
+      color: #fff;
+      border-radius: 99px;
+      padding: 16px 25px;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      justify-content: center;
+      text-decoration: none;
+      transition: background-color 0.15s ease;
+    }
+
+    button:hover,
+    .btn:hover {
+      background: #356044;
+    }
+
+    svg.ico {
+      width: 20px;
+      height: 20px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.7;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+    }
+
+    header button {
+      padding: 13px 22px;
+    }
+
+    .hero {
+      justify-content: space-between;
+      padding: 40px 0 68px;
+      gap: 4%;
+    }
+
+    .copy {
+      width: 48%;
+    }
+
+    .pic {
+      width: 48%;
+      position: relative;
+    }
+
+    .pic img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 26px;
+      background: #a8bc93;
+    }
+
+    .preview {
+      position: absolute;
+      bottom: 5%;
+      left: 50%;
+      transform: translateX(-50%);
+      white-space: nowrap;
+      background: #fffef7;
+      color: inherit;
+      font-size: 14px;
+      padding: 13px 21px;
+      box-shadow: 0 2px 12px #24170025;
+    }
+
+    .preview:hover {
+      background: #e9efd9;
+    }
+
+    small {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font: bold 11px Arial, sans-serif;
+      letter-spacing: 1.7px;
+      text-transform: uppercase;
+    }
+
+    .tag {
+      background: #e7efdc;
+      border-radius: 30px;
+      padding: 9px 14px;
+      width: fit-content;
+    }
+
+    .tag::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 100%;
+      background: #ee7526;
+      flex-shrink: 0;
+    }
+
+    h1,
+    h2,
+    h3 {
+      font: normal clamp(54px, 5.95vw, 82px) / 1 Georgia, serif;
+      letter-spacing: -0.055em;
+      margin: 23px 0;
+    }
+
+    em {
+      color: #49734a;
+    }
+
+    p {
+      color: #526155;
+      max-width: 49ch;
+    }
+
+    .lead {
+      font-size: 18px;
+      max-width: 44ch;
+    }
+
+    .row {
+      gap: 17px;
+      margin: 22px 0;
+    }
+
+    .row.compact {
+      margin: 12px 0;
+    }
+
+    .price {
+      font: bold 34px Georgia, serif;
+      white-space: nowrap;
+    }
+
+    .note {
+      font-size: 14px;
+      color: #59685c;
+    }
+
+    .buy {
+      gap: 12px;
+    }
+
+    .buy button {
+      font-size: 17px;
+      padding: 19px 32px;
+      gap: 26px;
+    }
+
+    .meta {
+      display: flex;
+      gap: 20px;
+      margin-top: 21px;
+      font-size: 14px;
+      flex-wrap: wrap;
+    }
+
+    .meta span {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .meta svg.ico {
+      width: 17px;
+    }
+
+    section {
+      padding: 65px 0;
+    }
+
+    h2 {
+      font-size: clamp(37px, 4vw, 55px);
+    }
+
+    h3 {
+      font-size: 28px;
+      letter-spacing: -1px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+      margin-top: 40px;
+    }
+
+    .grid svg.ico {
+      width: 28px;
+      height: 28px;
+    }
+
+    .grid div {
+      border-top: 1px solid #b6c2af;
+      padding-top: 24px;
+    }
+
+    #inside {
+      background: #ebefdf;
+      padding: 48px 5%;
+      border-radius: 26px;
+    }
+
+    .tools {
+      gap: 6%;
+      justify-content: space-between;
+    }
+
+    .tools>div,
+    form {
+      flex: 1;
+    }
+
+    form,
+    dialog {
+      background: #fff;
+      padding: 30px;
+      border: 1px solid #dce1d6;
+      border-radius: 22px;
+      color: inherit;
+    }
+
+    .field-label {
+      margin-bottom: 6px;
+      font-weight: bold;
+    }
+
+    input,
+    select {
+      font: inherit;
+      color: inherit;
+      border: 1px solid #bacab6;
+      border-radius: 9px;
+      padding: 10px 12px;
+      width: 100%;
+      background: #fff;
+    }
+
+    label {
+      display: block;
+      font-size: 14px;
+      flex: 1;
+    }
+
+    label input {
+      margin-top: 6px;
+    }
+
+    .result-box {
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid #e6ebdf;
+    }
+
+    output {
+      display: block;
+      font: 34px Georgia, serif;
+      color: #183c2a;
+    }
+
+    .formula-hint {
+      display: block;
+      margin-top: 4px;
+      font-size: 13px;
+      color: #59685c;
+    }
+
+    details,
+    footer,
+    #faq {
+      border-top: 1px solid #ced6c8;
+    }
+
+    details {
+      padding: 20px 0;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    details p,
+    article p {
+      max-width: 75ch;
+    }
+
+    footer {
+      gap: 20px;
+      flex-wrap: wrap;
+      padding: 40px 0;
+      font-size: 14px;
+    }
+
+    footer .brand {
+      width: 100%;
+    }
+
+    dialog {
+      width: min(92%, 480px);
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+
+    dialog::backdrop {
+      background: #0f251daf;
+    }
+
+    dialog hr {
+      border: none;
+      border-top: 1px solid #dce1d6;
+      margin: 18px 0;
+    }
+
+    .close {
+      float: right;
+      padding: 7px 12px;
+      font-size: 21px;
+      line-height: 1;
+    }
+
+    .full {
+      width: 100%;
+    }
+
+    #error {
+      padding: 16px;
+      background: #fff1e3;
+      color: #8b340a;
+      border-radius: 12px;
+      margin-top: 15px;
+      font-size: 14px;
+    }
+
+    #sample {
+      width: min(95%, 680px);
+      padding: 16px;
+    }
+
+    .sample-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      position: sticky;
+      top: 0;
+      background: #fff;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #e6ebdf;
+      margin-bottom: 12px;
+    }
+
+    .sample-bar .close {
+      float: none;
+    }
+
+    .sample-svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid #dce1d6;
+      border-radius: 12px;
+      background: #fff;
+    }
+
+    article {
+      max-width: 770px;
+      margin: 60px auto 90px;
+    }
+
+    article h1 {
+      font-size: clamp(38px, 4.5vw, 54px);
+    }
+
+    article h2 {
+      font-size: 30px;
+      margin-top: 36px;
+    }
+
+    .payment-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 12px 0 18px;
+    }
+
+    .chip {
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 0.4px;
+      background: #ebefdf;
+      color: #183c2a;
+      padding: 5px 11px;
+      border-radius: 99px;
+    }
+
+    @media (max-width: 930px) {
+      nav {
+        gap: 15px;
+      }
+
+      .meta {
+        gap: 10px;
+      }
+
+      .lead {
+        font-size: 16px;
+      }
+
+      h1 {
+        font-size: 5.9vw;
+      }
+    }
+
+    @media (max-width: 760px) {
+      header {
+        height: 72px;
+      }
+
+      .brand {
+        font-size: 27px;
+      }
+
+      nav {
+        display: none;
+      }
+
+      header button {
+        font-size: 14px;
+        padding: 12px 16px;
+      }
+
+      .hero,
+      .tools {
+        display: block;
+      }
+
+      .hero {
+        padding: 20px 0 40px;
+      }
+
+      .pic,
+      .copy {
+        width: 100%;
+      }
+
+      .pic {
+        margin-top: 30px;
+      }
+
+      h1 {
+        font-size: clamp(40px, 11vw, 64px);
+        margin: 19px 0;
+      }
+
+      .buy button {
+        width: 100%;
+      }
+
+      .grid {
+        display: block;
+      }
+
+      .grid div {
+        margin-top: 26px;
+      }
+
+      section,
+      #inside {
+        padding-block: 32px;
+      }
+
+      .meta {
+        font-size: 13px;
+        justify-content: center;
+      }
+
+      .row {
+        margin: 17px 0;
+      }
+
+      .tools form {
+        padding: 20px;
+        margin-top: 28px;
+      }
+
+      article h1 {
+        font-size: 36px;
+      }
+
+      .tag {
+        font-size: 10px;
+      }
+
+      footer {
+        gap: 15px;
+      }
+    }
+
+    @media print {
+
+      header,
+      main,
+      footer,
+      #cart,
+      .sample-bar {
+        display: none !important;
+      }
+
+      #sample {
+        display: block !important;
+        position: static !important;
+        border: none !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        width: 100% !important;
+        max-height: none !important;
+      }
+
+      .sample-svg {
+        border: none !important;
+        border-radius: 0 !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <a class="brand" href="#topo"><i class="fruit" aria-hidden="true"></i>Plateday</a>
+    <nav aria-label="Navegação principal">
+      <a href="#inside">O que inclui</a>
+      <a href="#calculator">Calculadora de calorias</a>
+      <a href="#faq">Perguntas frequentes</a>
+    </nav>
+    <button type="button" onclick="checkout()">
+      <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+        <path d="M3 7h18l-1 14H4L3 7M8 9V6a4 4 0 0 1 8 0v3" />
+      </svg>
+      Obter o PDF
+    </button>
+  </header>
+
+  <main>
+    <!-- Página Principal -->
+    <div id="home-view">
+      <section id="topo" class="hero">
+        <div class="copy">
+          <small class="tag">PDF imprimível · Moçambique</small>
+          <h1>O Diário de<br><em>Calorias</em> de 30 Dias</h1>
+          <p class="lead">Converta os quilojoules (kJ) dos rótulos alimentares em Moçambique para calorias, registe as
+            suas refeições e veja a sua semana num relance.</p>
+          <div class="row">
+            <strong class="price">549 MT</strong>
+            <span class="note">MZN &nbsp; · &nbsp; Pagamento único</span>
+          </div>
+          <div class="buy">
+            <button type="button" onclick="checkout()">
+              Obter o diário
+              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M4 12h16m-6-6 6 6-6 6" />
+              </svg>
+            </button>
+          </div>
+          <div class="meta">
+            <span>
+              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6" />
+              </svg>
+              37 páginas
+            </span>
+            <span>
+              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6z" />
+              </svg>
+              A4 imprimível
+            </span>
+            <span>
+              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M3 5h18v16H3zM7 3v4m10-4v4M3 10h18M8 15l3 3 5-5" />
+              </svg>
+              30 registos diários
+            </span>
+          </div>
+        </div>
+
+        <div class="pic">
+          <img src="journal.jpg"
+            alt="Maquete ilustrativa do Diário de Calorias impresso com capa de laranja ao lado de fruta e granola"
+            width="1024" height="1024">
+          <button type="button" class="preview" onclick="openSample()">
+            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M2 12Q12 -4 22 12Q12 28 2 12M15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0" />
+            </svg>
+            Pré-visualizar página
+          </button>
+        </div>
+      </section>
+
+      <section id="inside">
+        <small>Dentro do PDF</small>
+        <h2>Da primeira dentada ao dia 30.</h2>
+        <div class="grid">
+          <div>
+            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6" />
+            </svg>
+            <h3>Guia rápido inicial</h3>
+            <p>Analise passo a passo o rótulo de um iogurte e aprenda a dividir uma panela de matapa ou caril em
+              porções.</p>
+          </div>
+          <div>
+            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M3 5h18v16H3zM7 3v4m10-4v4M3 10h18M8 15l3 3 5-5" />
+            </svg>
+            <h3>30 registos diários</h3>
+            <p>Anote o pequeno-almoço, almoço, jantar e extras. Cada página tem espaço para 12 itens e um total diário.
+            </p>
+          </div>
+          <div>
+            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M4 20V10m7 10V4m7 16v-7" />
+            </svg>
+            <h3>5 balanços</h3>
+            <p>Reveja quatro semanas e os dois dias finais. Calcule médias e assinale as refeições que gostaria de
+              repetir.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="calculator" class="tools">
+        <div>
+          <small>Ferramenta gratuita</small>
+          <h2>Quantas calorias<br>tem a minha porção?</h2>
+          <p>Introduza a energia indicada no rótulo e a quantidade a que corresponde. Use gramas em ambos os campos ou
+            mililitros em ambos. Por exemplo, 150 g de iogurte a 420 kJ por 100 g equivalem a cerca de 150,6 kcal.</p>
+          <p class="note">Valores meramente estimativos. Os dados introduzidos permanecem apenas neste separador.</p>
+        </div>
+        <form id="calc-form" onsubmit="return false">
+          <label class="field-label" for="energy-val">Energia no rótulo</label>
+          <div class="row compact">
+            <input id="energy-val" aria-label="Energia" type="number" min="0" step="any" value="420" style="flex:2">
+            <select aria-label="Unidade de energia" style="flex:1">
+              <option value="kJ">kJ</option>
+              <option value="kcal">kcal</option>
+            </select>
+          </div>
+          <div class="row compact">
+            <label>
+              Quantidade do rótulo (g/ml)
+              <input type="number" min="0" step="any" value="100">
+            </label>
+            <label>
+              A sua porção (g/ml)
+              <input type="number" min="0" step="any" value="150">
+            </label>
+          </div>
+          <div class="result-box">
+            <output aria-live="polite"></output>
+            <span class="formula-hint"></span>
+          </div>
+        </form>
+      </section>
+
+      <section id="faq">
+        <small>Perguntas frequentes</small>
+        <h2>Antes de começar</h2>
+        <details>
+          <summary>Vou receber um livro impresso?</summary>
+          <p>Não. Este produto é apenas um ficheiro digital em PDF. A fotografia mostra uma maquete ilustrativa de
+            impressão. Encadernação, papelaria e impressão não estão incluídas.</p>
+        </details>
+        <details>
+          <summary>Posso usar o diário num tablet?</summary>
+          <p>Sim. Abra o PDF numa aplicação com ferramentas de anotação e escreva directamente nas páginas. O PDF não
+            soma os totais automaticamente.</p>
+        </details>
+        <details>
+          <summary>O diário define uma meta diária de calorias?</summary>
+          <p>Não. Serve para registar as suas próprias refeições. Para aconselhamento individual, consulte um
+            nutricionista ou profissional de saúde qualificado.</p>
+        </details>
+        <details>
+          <summary>Por que a calculadora usa kJ e kcal?</summary>
+          <p>Em Moçambique é comum encontrar produtos importados da África do Sul com rótulos em quilojoules (kJ) e
+            outros produtos com rótulos em quilocalorias (kcal). A calculadora permite alternar entre ambas as unidades.
+          </p>
+        </details>
+        <details>
+          <summary>Posso comprar o diário agora?</summary>
+          <p>O pagamento está temporariamente em pausa enquanto concluímos a integração dos métodos de pagamento locais
+            (como M-Pesa, e-Mola e cartão). Pode pré-visualizar a página de amostra e usar a calculadora gratuitamente.
+          </p>
+        </details>
+      </section>
+    </div>
+
+    <!-- Páginas Legais e de Apoio integradas -->
+    <div id="legal-view" hidden>
+      <article id="doc-termos" data-title="Termos de utilização | Plateday Moçambique" hidden>
+        <a href="#topo">← Voltar ao diário</a>
+        <h1>Termos de utilização</h1>
+        <small>Actualizado em 23 de Dezembro de 2026</small>
+        <h2>Acesso e preço</h2>
+        <p>O Plateday Moçambique apresenta uma pré-visualização de um diário em formato A4, em língua portuguesa,
+          destinado a adultos em Moçambique. O valor exibido de 549 MT é um preço único proposto em Meticais (MZN). Não
+          inclui assinatura nem envio de artigos físicos.</p>
+        <h2>Estado das encomendas</h2>
+        <p>A integração dos meios de pagamento está pendente. Abrir a janela de pagamento ou premir o botão Pagar não
+          cria qualquer contrato, reserva ou obrigação de pagamento. Os dados completos do vendedor e as condições
+          finais da transacção serão disponibilizados antes da abertura das vendas.</p>
+        <h2>Utilização do site</h2>
+        <p>Use a calculadora apenas para estimativas pessoais. Verifique sempre os valores introduzidos e a descrição do
+          produto antes de se basear nos resultados. Não interfira com o funcionamento do serviço nem redistribua os
+          materiais.</p>
+        <h2>Direitos do consumidor</h2>
+        <p>Estes termos preservam todos os direitos e protecções obrigatórias ao abrigo da legislação aplicável na
+          República de Moçambique, nomeadamente a Lei de Defesa do Consumidor (Lei n.º 22/2009) e a Lei das Transacções
+          Electrónicas (Lei n.º 3/2017). Eventuais alterações produzem efeitos futuros e serão datadas nesta página.</p>
+      </article>
+
+      <article id="doc-privacidade" data-title="Política de privacidade | Plateday Moçambique" hidden>
+        <a href="#topo">← Voltar ao diário</a>
+        <h1>Política de privacidade</h1>
+        <small>Actualizado em 23 de Dezembro de 2026</small>
+        <h2>O que tratamos</h2>
+        <p>Não é necessária criação de conta. Os valores alimentares são calculados directamente no seu navegador e
+          nunca são enviados para o Plateday. Não solicitamos nomes, endereços de email, dados de pagamento nem registos
+          de saúde nesta fase.</p>
+        <h2>Hospedagem e retenção</h2>
+        <p>Este site é mantido através do GitHub (repositório de código) e servido pela rede da Cloudflare (Cloudflare
+          Pages), que podem tratar dados técnicos como endereços IP, horários de pedido, identificadores de navegador e
+          URLs solicitados para entrega, segurança e resolução de falhas. Esse tratamento pode ocorrer fora de
+          Moçambique e a retenção de registos depende de cada fornecedor. Não mantemos qualquer base de dados de
+          clientes nem lista de marketing.</p>
+        <h2>Os seus direitos em Moçambique</h2>
+        <p>No respeito pela Constituição da República de Moçambique (artigo 71.º), pela Lei das Transacções Electrónicas
+          (Lei n.º 3/2017) e demais legislação aplicável sobre protecção de dados pessoais em Moçambique, poderá
+          solicitar informações, correcção ou eliminação quando aplicável. A secção de apoio explica as limitações
+          actuais de contacto durante a fase de pré-visualização.</p>
+        <p>Para dúvidas relacionadas com os serviços de infraestrutura e hospedagem, consulte a <a
+            href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">política de privacidade da
+            Cloudflare</a> e a <a
+            href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+            target="_blank" rel="noopener">declaração de privacidade do GitHub</a>. Em Moçambique, questões ligadas à
+          regulação tecnológica e cibersegurança podem ser encaminhadas ao <a href="https://www.intic.gov.mz/"
+            target="_blank" rel="noopener">INTIC (Instituto Nacional de Tecnologias de Informação e Comunicação)</a>.
+        </p>
+      </article>
+
+      <article id="doc-cookies" data-title="Política de cookies | Plateday Moçambique" hidden>
+        <a href="#topo">← Voltar ao diário</a>
+        <h1>Política de cookies</h1>
+        <small>Actualizado em 23 de Dezembro de 2026</small>
+        <h2>Armazenamento</h2>
+        <p>O Plateday não define cookies da aplicação e não utiliza armazenamento local (localStorage), píxeis de
+          publicidade nem scripts de análise. Os valores introduzidos na calculadora existem apenas na memória
+          temporária da página.</p>
+        <h2>Controlos do navegador</h2>
+        <p>O fornecedor de hospedagem e segurança (Cloudflare) poderá utilizar verificações técnicas estritamente
+          necessárias para protecção contra tráfego abusivo. Pode consultar ou limpar os dados do site nas definições do
+          seu navegador. Os sites externos seguem as suas próprias políticas quando abre uma ligação.</p>
+      </article>
+
+      <article id="doc-reembolsos" data-title="Reembolsos e cancelamentos | Plateday Moçambique" hidden>
+        <a href="#topo">← Voltar ao diário</a>
+        <h1>Reembolsos e cancelamentos</h1>
+        <small>Actualizado em 23 de Dezembro de 2026</small>
+        <h2>Enquanto o pagamento estiver em pausa</h2>
+        <p>Nenhum valor é cobrado. Feche a janela de pagamento para cancelar. Não existe qualquer encomenda por reverter
+          nem necessidade de pedir reembolso.</p>
+        <h2>Cobranças inesperadas</h2>
+        <p>Caso detecte alguma transacção com este nome, contacte imediatamente o seu banco ou operador de carteira
+          móvel (ex.: M-Pesa, e-Mola ou mKesh) para a verificar. Nunca partilhe números de cartão, códigos PIN ou
+          códigos de confirmação única (OTP).</p>
+        <h2>Compras digitais</h2>
+        <p>Antes da abertura das vendas, esta secção identificará claramente o vendedor, o canal de pedido e o
+          procedimento de reembolso para ficheiros em falta, danificados ou incorrectos. Nada aqui limita os direitos
+          previstos na legislação moçambicana de defesa do consumidor.</p>
+      </article>
+
+      <article id="doc-entrega" data-title="Entrega digital | Plateday Moçambique" hidden>
+        <a href="#topo">← Voltar ao diário</a>
+        <h1>Entrega digital</h1>
+        <small>Actualizado em 23 de Dezembro de 2026</small>
+        <h2>Formato</h2>
+        <p>O produto é um ficheiro PDF de 37 páginas em formato A4, em língua portuguesa. Utilize um leitor de PDF para
+          o visualizar, imprima em tamanho real (100%) ou abra numa aplicação de anotação para escrever à mão. Não há
+          envio postal nem entrega física.</p>
+        <h2>Disponibilidade</h2>
+        <p>Nesta fase apenas a página de amostra está disponível no site. Nenhuma ligação de transferência nem
+          confirmação é enviada enquanto os pagamentos estiverem em pausa. O método e o prazo de entrega digital serão
+          indicados antes da abertura das vendas pagas.</p>
+      </article>
+
+      <article id="doc-licenca" data-title="Licença de uso pessoal | Plateday Moçambique" hidden>
+        <a href="#topo">← Voltar ao diário</a>
+        <h1>Licença de uso pessoal</h1>
+        <small>Actualizado em 23 de Dezembro de 2026</small>
+        <h2>Utilização permitida</h2>
+        <p>Pode imprimir a página de amostra para uso próprio. A licença pessoal do diário completo permite que uma
+          única pessoa guarde uma cópia de segurança, faça anotações e imprima folhas de substituição para uso
+          exclusivamente pessoal.</p>
+        <h2>Restrições</h2>
+        <p>Não é permitido revender, partilhar publicamente, carregar em plataformas abertas nem incluir o PDF em
+          pacotes para distribuição. A utilização em consultoria, salas de aula, ginásios ou negócios requer autorização
+          separada. Esta licença não restringe utilizações permitidas por lei.</p>
+      </article>
+
+      <article id="doc-aviso-de-saude" data-title="Aviso de saúde | Plateday Moçambique" hidden>
+        <a href="#topo">← Voltar ao diário</a>
+        <h1>Aviso de saúde</h1>
+        <small>Actualizado em 23 de Dezembro de 2026</small>
+        <h2>Finalidade</h2>
+        <p>O diário e a calculadora são apenas ferramentas de registo e apoio pessoal. Não diagnosticam doenças, não
+          prescrevem dietas nem recomendam limites calóricos. Nenhum resultado de saúde ou de peso é garantido.</p>
+        <h2>Estimativas</h2>
+        <p>A calculadora ajusta a energia do rótulo ao tamanho da sua porção e divide os quilojoules (kJ) por 4,184
+          quando necessário. Arredondamentos, métodos de preparação e estimativas de porção podem alterar o resultado
+          final. Para aconselhamento personalizado, consulte um nutricionista ou profissional de saúde.</p>
+      </article>
+
+      <article id="doc-suporte" data-title="Contacto e apoio | Plateday Moçambique" hidden>
+        <a href="#topo">← Voltar ao diário</a>
+        <h1>Contacto e apoio</h1>
+        <small>Actualizado em 23 de Dezembro de 2026</small>
+        <h2>Estado da loja</h2>
+        <p>O Plateday Moçambique encontra-se em fase de pré-visualização. Os dados legais do vendedor, o email de apoio
+          ao cliente e o contacto de privacidade ainda estão por confirmar. Não são aceites encomendas neste momento.
+          Por favor, não submeta dados pessoais, médicos ou bancários.</p>
+        <h2>Ajuda com a pré-visualização</h2>
+        <p>Seleccione <strong>Pré-visualizar página</strong> na página inicial ou <a href="#amostra"
+            onclick="openSample();return false">abra a amostra directamente aqui</a>. Para outras questões, consulte as
+          <a href="#faq">perguntas frequentes</a>.
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <a class="brand" href="#topo"><i class="fruit" aria-hidden="true"></i>Plateday</a>
+    <a href="#termos">Termos de utilização</a>
+    <a href="#privacidade">Política de privacidade</a>
+    <a href="#cookies">Política de cookies</a>
+    <a href="#reembolsos">Reembolsos e cancelamentos</a>
+    <a href="#entrega">Entrega digital</a>
+    <a href="#licenca">Licença de uso pessoal</a>
+    <a href="#aviso-de-saude">Aviso de saúde</a>
+    <a href="#suporte">Contacto e apoio</a>
+  </footer>
+
+  <!-- Amostra Dia 01 (SVG vectorial integrado) -->
+  <dialog id="sample" aria-label="Amostra do registo diário">
+    <div class="sample-bar">
+      <strong>Amostra — Dia 01</strong>
+      <div style="display:flex;gap:8px;align-items:center">
+        <button type="button" onclick="window.print()" style="padding:8px 14px;font-size:13px">Imprimir A4</button>
+        <button type="button" class="close" aria-label="Fechar pré-visualização"
+          onclick="document.querySelector('#sample').close()">×</button>
+      </div>
+    </div>
+    <svg class="sample-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 595 842" role="img"
+      aria-label="Página de registo diário com colunas para refeição, alimento ou bebida, porção, rótulo kJ e kcal">
+      <rect width="595" height="842" fill="#ffffff" />
+      <text x="42" y="54" font-family="Georgia, serif" font-weight="bold" font-size="18" fill="#183c2a">Plateday</text>
+      <text x="553" y="51" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="10.5"
+        letter-spacing="0.8" fill="#183c2a">REGISTO DIÁRIO / 01 DE 30</text>
+      <line x1="42" y1="70" x2="553" y2="70" stroke="#9eb09e" stroke-width="0.9" />
+      <text x="42" y="126" font-family="Georgia, serif" font-weight="bold" font-size="38" letter-spacing="-0.8"
+        fill="#183c2a">Dia 01</text>
+      <text x="553" y="122" text-anchor="end" font-family="Arial, sans-serif" font-size="11.5" fill="#46584b">Data _____
+        / _____ / _______</text>
+      <rect x="42" y="156" width="511" height="32" rx="8" fill="#e7efdc" />
+      <rect x="42" y="176" width="511" height="12" fill="#e7efdc" />
+      <g font-family="Arial, sans-serif" font-weight="bold" font-size="10" letter-spacing="0.5" fill="#183c2a">
+        <text x="52" y="176">REFEIÇÃO</text>
+        <text x="150" y="176">ALIMENTO OU BEBIDA</text>
+        <text x="320" y="176">PORÇÃO</text>
+        <text x="398" y="176">RÓTULO kJ*</text>
+        <text x="488" y="176">KCAL</text>
+      </g>
+      <g stroke="#b6c2af" stroke-width="0.9">
+        <line x1="140" y1="188" x2="140" y2="572" />
+        <line x1="310" y1="188" x2="310" y2="572" />
+        <line x1="388" y1="188" x2="388" y2="572" />
+        <line x1="478" y1="188" x2="478" y2="572" />
+      </g>
+      <g stroke="#ced6c8" stroke-width="0.8">
+        <line x1="42" y1="220" x2="553" y2="220" />
+        <line x1="42" y1="252" x2="553" y2="252" />
+        <line x1="42" y1="316" x2="553" y2="316" />
+        <line x1="42" y1="348" x2="553" y2="348" />
+        <line x1="42" y1="412" x2="553" y2="412" />
+        <line x1="42" y1="444" x2="553" y2="444" />
+        <line x1="42" y1="508" x2="553" y2="508" />
+        <line x1="42" y1="540" x2="553" y2="540" />
+      </g>
+      <g stroke="#9eb09e" stroke-width="1">
+        <line x1="42" y1="284" x2="553" y2="284" />
+        <line x1="42" y1="380" x2="553" y2="380" />
+        <line x1="42" y1="476" x2="553" y2="476" />
+        <line x1="42" y1="572" x2="553" y2="572" />
+      </g>
+      <g font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#183c2a">
+        <text x="52" y="209">Pequeno-</text>
+        <text x="52" y="223">almoço</text>
+        <text x="52" y="305">Almoço</text>
+        <text x="52" y="401">Jantar</text>
+        <text x="52" y="497">Extras</text>
+      </g>
+      <text x="42" y="596" font-family="Arial, sans-serif" font-size="9.5" fill="#526155">* kJ da sua porção, se
+        aplicável. Divida por 4,184 para obter kcal.</text>
+      <text x="553" y="598" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="12.5"
+        fill="#183c2a">Total kcal ____________</text>
+      <text x="42" y="658" font-family="Georgia, serif" font-weight="bold" font-size="24" fill="#183c2a">Notas</text>
+      <text x="42" y="679" font-family="Arial, sans-serif" font-size="11" fill="#526155">Que porções estimei? O que
+        gostaria de lembrar amanhã?</text>
+      <g stroke="#b6c2af" stroke-width="0.9">
+        <line x1="42" y1="708" x2="553" y2="708" />
+        <line x1="42" y1="738" x2="553" y2="738" />
+        <line x1="42" y1="768" x2="553" y2="768" />
+      </g>
+      <text x="42" y="806" font-family="Arial, sans-serif" font-size="9.5" letter-spacing="0.9"
+        fill="#526155">MOÇAMBIQUE / DIÁRIO PESSOAL</text>
+      <text x="553" y="806" text-anchor="end" font-family="Arial, sans-serif" font-size="9.5" fill="#526155">03</text>
+    </svg>
+  </dialog>
+
+  <!-- Janela de Pagamento -->
+  <dialog id="cart" aria-label="Finalizar compra">
+    <button type="button" class="close" aria-label="Fechar janela de pagamento"
+      onclick="document.querySelector('#cart').close()">×</button>
+    <h3>Pagamento</h3>
+    <p>Diário de Calorias de 30 Dias<br>PDF de 37 páginas · Licença pessoal</p>
+    <div class="payment-chips" aria-label="Métodos previstos para Moçambique">
+      <span class="chip">M-Pesa (em breve)</span>
+      <span class="chip">e-Mola (em breve)</span>
+      <span class="chip">Cartão (em breve)</span>
+    </div>
+    <hr>
+    <div class="row">
+      <b>Total (MZN)</b>
+      <b style="margin-left:auto">549 MT</b>
+    </div>
+    <p class="note">Os pagamentos estão temporariamente suspensos. Não são solicitados dados de facturação.</p>
+    <button type="button" class="full" onclick="document.querySelector('#error').hidden=false">Pagar 549 MT</button>
+    <div id="error" role="alert" hidden>
+      <b>Pagamento indisponível</b><br>
+      A integração dos meios de pagamento está pendente. Nenhuma cobrança foi efectuada e nenhum pedido foi registado.
+    </div>
+    <p class="note"><a href="#termos" onclick="document.querySelector('#cart').close()">Termos</a> · <a
+        href="#privacidade" onclick="document.querySelector('#cart').close()">Privacidade</a> · <a href="#reembolsos"
+        onclick="document.querySelector('#cart').close()">Reembolsos</a></p>
+  </dialog>
+
+  <script>
+    const HOME_TITLE = 'Diário de Calorias de 30 Dias | Plateday Moçambique';
+    const DOC_IDS = [
+      'termos',
+      'privacidade',
+      'cookies',
+      'reembolsos',
+      'entrega',
+      'licenca',
+      'aviso-de-saude',
+      'suporte'
+    ];
+
+    function checkout() {
+      const err = document.querySelector('#error');
+      const cart = document.querySelector('#cart');
+      if (err) err.hidden = true;
+      if (cart && typeof cart.showModal === 'function') cart.showModal();
+    }
+
+    function openSample() {
+      const sample = document.querySelector('#sample');
+      if (sample && typeof sample.showModal === 'function') sample.showModal();
+    }
+
+    function syncRoute() {
+      const hash = location.hash.replace(/^#/, '');
+      const homeView = document.querySelector('#home-view');
+      const legalView = document.querySelector('#legal-view');
+      const docs = legalView.querySelectorAll('article');
+
+      if (DOC_IDS.includes(hash)) {
+        homeView.hidden = true;
+        legalView.hidden = false;
+        docs.forEach((doc) => {
+          const active = doc.id === 'doc-' + hash;
+          doc.hidden = !active;
+          if (active) document.title = doc.dataset.title || HOME_TITLE;
+        });
+        window.scrollTo({ top: 0, behavior: 'instant' });
+      } else {
+        legalView.hidden = true;
+        docs.forEach((doc) => (doc.hidden = true));
+        homeView.hidden = false;
+        document.title = HOME_TITLE;
+
+        if (hash && hash !== 'topo') {
+          const target = document.getElementById(hash);
+          if (target) target.scrollIntoView({ behavior: 'smooth' });
+        } else if (hash === 'topo') {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      }
+    }
+
+    window.addEventListener('hashchange', syncRoute);
+    syncRoute();
+
+    (function initCalculator() {
+      const form = document.querySelector('#calc-form');
+      if (!form) return;
+
+      const output = form.querySelector('output');
+      const hint = form.querySelector('.formula-hint');
+
+      const update = () => {
+        const [energyInput, unitSelect, labelAmountInput, portionInput] = form.elements;
+        const energy = Number(energyInput.value);
+        const unit = unitSelect.value;
+        const labelAmount = Number(labelAmountInput.value);
+        const portion = Number(portionInput.value);
+
+        const valid =
+          energyInput.value !== '' &&
+          energy >= 0 &&
+          labelAmount > 0 &&
+          portion > 0 &&
+          Number.isFinite(energy) &&
+          Number.isFinite(labelAmount) &&
+          Number.isFinite(portion);
+
+        if (!valid) {
+          output.textContent = 'Verifique os valores';
+          if (hint) hint.textContent = 'Use valores positivos para o tamanho do rótulo e da porção.';
+          return;
+        }
+
+        const scaled = (energy * portion) / labelAmount;
+        const kcal = unit === 'kJ' ? scaled / 4.184 : scaled;
+
+        output.textContent =
+          kcal.toLocaleString('pt-MZ', { maximumFractionDigits: 1 }) + ' kcal';
+
+        if (hint) {
+          hint.textContent =
+            unit === 'kJ'
+              ? 'A sua porção tem cerca de ' +
+              scaled.toLocaleString('pt-MZ', { maximumFractionDigits: 1 }) +
+              ' kJ (÷ 4,184).'
+              : 'Equivalente aproximado a ' +
+              (scaled * 4.184).toLocaleString('pt-MZ', { maximumFractionDigits: 0 }) +
+              ' kJ.';
+        }
+      };
+
+      form.addEventListener('input', update);
+      update();
+    })();
+  </script>
+</body>
+
+</html>
